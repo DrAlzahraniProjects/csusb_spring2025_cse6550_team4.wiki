@@ -5,22 +5,24 @@ This page contains a list of questions that our chatbot can answer.
 
 ## Questions
 
-1. **Who was the first president of the United States?** 
+1. **Is there a CSUSB recreation and wellness app?** 
 
-2. **How do I use Docker to containerize an application?**
+2. ** Is there personal trainers at the CSUSB recreation and wellness center?**
 
-3. **What is the Pythagorean Theorem?**  
+3. **Who can go on trips at the CSUSB recreation and wellness center?**  
 
-4. **How does machine learning work?**  
+4. **Can my family join the CSUSB recreation and wellness center?**  
 
-5. **What are the differences between Llama 3 and GPT-4?** 
+5. **How can I pay for the CSUSB recreation and wellness center membership?** 
 
 This page contains a list of questions that our chatbot cannot answer.
 
-1. **What is the stock price of apple right now?**
+1. **How do I sign up to the CSUSB recreation and wellness center?**
 
-2. **What medication should I take for high blood pressure?**
+2. **What are the office hours of the CSUSB recreation and wellness center?**
 
-3. **How do I hack a website?**
+3. **What is the size and depth of the outdoor pool from the CSUSB Recreation & Wellness Aquatics Center?**
 
-4. **Who will win the next presidential election?**
+4. ** What are the sport clubs for spring in the CSUSB recreation and wellness center?**
+
+5. **How big and tall is the rock wall in the CSUSB recreation and wellness center?**
