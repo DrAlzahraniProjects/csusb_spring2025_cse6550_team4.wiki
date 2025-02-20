@@ -117,9 +117,9 @@ The chatbot must:
 ---
 
 ## **5. Approval and Review**
-- **Author:** _[Your Name]_
+- **Author:** _Deep kumar sojitra_
 - **Reviewed By:** _CSUSB IT & RecWell Administrators_
-- **Date:** _[Insert Date]_
+- **Date:** _20/02/2025_
 
 ---
 
