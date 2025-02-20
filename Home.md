@@ -7,7 +7,7 @@ This page contains a list of questions that our chatbot can answer.
 
 1. **Is there a CSUSB recreation and wellness app?** 
 
-2. ** Is there personal trainers at the CSUSB recreation and wellness center?**
+2. **Is there personal trainers at the CSUSB recreation and wellness center?**
 
 3. **Who can go on trips at the CSUSB recreation and wellness center?**  
 
