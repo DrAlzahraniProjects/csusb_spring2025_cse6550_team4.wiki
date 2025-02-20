@@ -118,7 +118,6 @@ The chatbot must:
 
 ## **5. Approval and Review**
 - **Author:** _Deep kumar sojitra_
-- **Reviewed By:** _CSUSB IT & RecWell Administrators_
 - **Date:** _20/02/2025_
 
 ---
