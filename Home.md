@@ -1,9 +1,9 @@
 Welcome to the csusb_spring2025_cse6550_team4 wiki!          
 # Chatbot FAQ
 
-This page contains a list of questions that our chatbot can answer.
-
 ## Questions
+
+List of questions that our chatbot can answer.
 
 1. **Is there a CSUSB recreation and wellness app?** 
 
@@ -15,7 +15,7 @@ This page contains a list of questions that our chatbot can answer.
 
 5. **How can I pay for the CSUSB recreation and wellness center membership?** 
 
-This page contains a list of questions that our chatbot cannot answer.
+List of questions that our chatbot cannot answer.
 
 1. **How do I sign up to the CSUSB recreation and wellness center?**
 
