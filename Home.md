@@ -23,6 +23,6 @@ This page contains a list of questions that our chatbot cannot answer.
 
 3. **What is the size and depth of the outdoor pool from the CSUSB Recreation & Wellness Aquatics Center?**
 
-4. ** What are the sport clubs for spring in the CSUSB recreation and wellness center?**
+4. **What are the sport clubs for spring in the CSUSB recreation and wellness center?**
 
 5. **How big and tall is the rock wall in the CSUSB recreation and wellness center?**
