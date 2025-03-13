@@ -1,41 +1,41 @@
 # **Software Requirements Specification (SRS) – CSUSB RecWell Chatbot**
+ 
+# Table of Contents  
 
-Table of Contents
-Introduction
-1.1 Purpose
-1.2 Document Conventions
-1.3 Intended Audience and Reading Suggestions
-1.4 Product Scope
-1.5 References
+1. [Introduction](#introduction)  
+   - [Purpose](#purpose)  
+   - [Document Conventions](#document-conventions)  
+   - [Intended Audience and Reading Suggestions](#intended-audience-and-reading-suggestions)  
+   - [Product Scope](#product-scope)  
+   - [References](#references)  
 
-Overall Description
-2.1 Product Functions
-2.2 User Characteristics
-2.3 Operating Environment
-2.4 Constraints
-2.5 Assumptions and Dependencies
+2. [Overall Description](#overall-description)  
+   - [Product Functions](#product-functions)  
+   - [User Characteristics](#user-characteristics)  
+   - [Operating Environment](#operating-environment)  
+   - [Constraints](#constraints)  
+   - [Assumptions and Dependencies](#assumptions-and-dependencies)  
 
-System Features
-3.1 Functional Requirements
+3. [System Features](#system-features)  
+   - [Functional Requirements](#functional-requirements)  
 
-Future Enhancements
+4. [Future Enhancements](#future-enhancements)  
 
-External Interface Requirements
-5.1 User Interfaces
-5.2 Hardware Interfaces
-5.3 Software Interfaces
-5.4 Communication Interfaces
+5. [External Interface Requirements](#external-interface-requirements)  
+   - [User Interfaces](#user-interfaces)  
+   - [Hardware Interfaces](#hardware-interfaces)  
+   - [Software Interfaces](#software-interfaces)  
+   - [Communication Interfaces](#communication-interfaces)  
 
-Nonfunctional Requirements
-6.1 Performance Requirements
-6.2 Safety Requirements
-6.3 Security Requirements
-6.4 Software Quality Attributes
+6. [Nonfunctional Requirements](#nonfunctional-requirements)  
+   - [Performance Requirements](#performance-requirements)  
+   - [Safety Requirements](#safety-requirements)  
+   - [Security Requirements](#security-requirements)  
+   - [Software Quality Attributes](#software-quality-attributes)  
 
-Appendices
-7.1 Glossary
-7.2 References
-
+7. [Appendices](#appendices)  
+   - [Glossary](#glossary)  
+   - [References](#references) 
 
 
 ## 1. Introduction
@@ -191,7 +191,7 @@ Communication with the chatbot will occur through a web-based interface using AI
 - *CSUSB IT Security Guidelines:* [https://www.csusb.edu/it-security](https://www.csusb.edu/it-security)
 - *AI Chatbot Development Frameworks:* Industry best practices and guidelines.
 
-## **5. Approval and Review**
+## **8. Approval and Review**
 - **Author:** _Deep kumar sojitra_
 - **Date:** _20/02/2025_
 
