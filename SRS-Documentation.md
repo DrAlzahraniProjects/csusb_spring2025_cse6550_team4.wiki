@@ -1,5 +1,43 @@
 # **Software Requirements Specification (SRS) – CSUSB RecWell Chatbot**
 
+Table of Contents
+Introduction
+1.1 Purpose
+1.2 Document Conventions
+1.3 Intended Audience and Reading Suggestions
+1.4 Product Scope
+1.5 References
+
+Overall Description
+2.1 Product Functions
+2.2 User Characteristics
+2.3 Operating Environment
+2.4 Constraints
+2.5 Assumptions and Dependencies
+
+System Features
+3.1 Functional Requirements
+
+Future Enhancements
+
+External Interface Requirements
+5.1 User Interfaces
+5.2 Hardware Interfaces
+5.3 Software Interfaces
+5.4 Communication Interfaces
+
+Nonfunctional Requirements
+6.1 Performance Requirements
+6.2 Safety Requirements
+6.3 Security Requirements
+6.4 Software Quality Attributes
+
+Appendices
+7.1 Glossary
+7.2 References
+
+
+
 ## 1. Introduction
 
 ### 1.1 Purpose
