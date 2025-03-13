@@ -84,9 +84,9 @@ The chatbot will serve:
 ---
 
 ### 2.5 Assumptions and Dependencies
-- ✅ The chatbot will be maintained by CSUSB IT staff
-- ✅ Users will have internet access to use the chatbot
-- ✅ The chatbot will be updated regularly to improve responses
+-  The chatbot will be maintained by CSUSB IT staff
+-  Users will have internet access to use the chatbot
+-  The chatbot will be updated regularly to improve responses
  
 
 ---
@@ -95,10 +95,10 @@ The chatbot will serve:
 
 ### 3.1 Functional Requirements
 The chatbot must:
-- ✅ Provide accurate responses based on pre-programmed FAQs
-- ✅ Offer links to official RecWell resources for additional details
-- ✅ Recognize and process user queries using NLP
-- ✅ Handle multiple users simultaneously without delays
+-  Provide accurate responses based on pre-programmed FAQs
+-  Offer links to official RecWell resources for additional details
+-  Recognize and process user queries using NLP
+-  Handle multiple users simultaneously without delays
 
 ## 4. Future Enhancements
 -  Voice-enabled chatbot interactions
