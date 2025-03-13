@@ -101,9 +101,9 @@ The chatbot must:
 - ✅ Handle multiple users simultaneously without delays
 
 ## 4. Future Enhancements
-- 🚀 Voice-enabled chatbot interactions
-- 🌎 Multilingual support for non-English speakers
-- 📱 Mobile app integration for quick access
+-  Voice-enabled chatbot interactions
+-  Multilingual support for non-English speakers
+-  Mobile app integration for quick access
 
 ## 5. External Interface Requirements
 
