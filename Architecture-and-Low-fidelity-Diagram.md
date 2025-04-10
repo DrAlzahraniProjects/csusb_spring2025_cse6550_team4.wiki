@@ -8,7 +8,8 @@
 ## Low Fidelity Diagram
 
 
-!![Low Fidelity](https://github.com/user-attachments/assets/173ffaee-1bd1-4587-a493-8e1a4d18cb82)
+![Screenshot 2025-04-10 090710](https://github.com/user-attachments/assets/f66b18a9-19bf-4640-9e35-6cb882e9b1a2)
+
 
 
 ***
