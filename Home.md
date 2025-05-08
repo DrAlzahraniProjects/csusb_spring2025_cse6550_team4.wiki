@@ -47,4 +47,4 @@ The chatbot provides **instant responses** to inquiries, enhancing accessibility
 1. **Fork the Repository** - Click the "Fork" button at the top right of the repository.  
 2. **Clone the Repository** - Use the command:  
    ```bash
-   git clone https://github.com/YOUR_USERNAME/RecWell-Chatbot.git
+   git clone https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team4.git
